@@ -1,5 +1,6 @@
 <h1 align="center">Hi 👋, I'm Laksh Doshi</h1>
 <h3 align="center">Software Engineer at HCL Technologies, Bangalore</h3>
+<h3 align="center">Ansible, Azure Pipelines, GitHub, Cloudera Data platforms</h3>
 <h3 align="center">An IT Engineer Graduated from Mumbai University, Thadomal Shahani Engineering College</h3>
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=laksh3002&label=Profile%20views&color=0e75b6&style=flat" alt="laksh3002" /> </p>
