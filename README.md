@@ -7,11 +7,11 @@
 
 - 🔭 I have worked on a project Titled: LawLense - An AI System that would translate complex court judgements and constitution articles into simpler form using **Beautiful Soup, JupyterLab, Python Pandas, VS code, Gemini API, FastAPI, Gradio**.
 
-- 🌱 Tools for Data Analytics completed with hands on Experience: **Power BI, Web Scraping using Beautiful Soup, Python, SQL and Mircrosoft Excel**
+- 🌱 Tools for Data Analytics completed with hands on Experience: **Power BI, Web Scraping using Beautiful Soup, Python, SQL and Mircrosoft Excel, Ansible**
 
-- 💬 Other tools: **Amazon Web Services (AWS) and DataBricks.**
+- 💬 Other tools: **Amazon Web Services (AWS) and DataBricks and Azure DevOps**
 
-- 💬 Ask me about **Data Processing, Big Data Collection, Data Science and Also about Mobile App Development**
+- 💬 Ask me about **Data Processing, Big Data Collection, Data Science, Business analysis**
 
 - 📫 To reach me Email me at: **lakshdosh04@gmail.com**
 
